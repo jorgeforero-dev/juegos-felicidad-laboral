@@ -4,18 +4,26 @@ Juegos interactivos para facilitar talleres y conferencias de bienestar y salud 
 
 Desarrollados por **Jorge Luis Forero Herrera** · Profesional en Psicología · Magíster en Prevención de Riesgos Laborales.
 
-## Juegos disponibles
+## Equilibrio trabajo-familia
 
 | Juego | De qué trata | Jugar |
 |---|---|---|
 | **El estrés viaja** | Una carrera animada de la planta a la casa. El grupo le dice a quien juega cuándo saltar y cuándo deslizarse. En el camino hay paradas con preguntas para conversar sobre cómo dejar el estrés del trabajo antes de llegar a casa. Pensado para proyectar en pantalla compartida. | [Abrir](https://jorgeforero-dev.github.io/juegos-felicidad-laboral/El_estres_viaja.html) |
 | **Postal para casa** | Cada participante arma una postal animada para alguien de su familia: elige el destinatario, escribe su mensaje y el momento del día, y la descarga o la comparte por WhatsApp. | [Abrir](https://jorgeforero-dev.github.io/juegos-felicidad-laboral/Postal_para_casa.html) |
 
+## Felicidad laboral · Sentido y engagement
+
+| Juego | De qué trata | Jugar |
+|---|---|---|
+| **Gran Premio Engagement** | Carrera de karts en pseudo-3D. Cada vuelta plantea preguntas sobre las tres dimensiones del engagement: vigor, dedicación y absorción. Pensado para proyectar. | [Abrir](https://jorgeforero-dev.github.io/juegos-felicidad-laboral/Juego1_Gran_Premio.html) |
+| **Operación Energía** | Tres misiones, de la válvula al país: cerrar una fuga, conversar en equipo y entregar la carga. Muestra cómo cada tarea aporta a un propósito mayor. Pensado para proyectar. | [Abrir](https://jorgeforero-dev.github.io/juegos-felicidad-laboral/Juego2_Operacion_Energia.html) |
+| **El gran rescate** | Aventura en pixel art con preguntas de sentido y engagement. Cada respuesta acertada acerca al héroe al rescate. Pensado para proyectar. | [Abrir](https://jorgeforero-dev.github.io/juegos-felicidad-laboral/Juego3_El_Gran_Rescate.html) |
+
 ## Cómo usarlos
 
 1. Abre el enlace en Chrome, Edge o Safari, en computador o celular.
-2. **El estrés viaja:** se juega con el teclado (flechas y barra espaciadora). Lo ideal es que el facilitador lo proyecte y el grupo participe por chat o en voz alta.
-3. **Postal para casa:** funciona bien en celular; no necesita conexión con otros dispositivos.
+2. Los juegos de grupo se proyectan en pantalla compartida y el facilitador los maneja; el grupo participa en voz alta o por chat.
+3. **Postal para casa** funciona bien en celular; no necesita conexión con otros dispositivos.
 
 ## Privacidad
 
