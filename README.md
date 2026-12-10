@@ -4,20 +4,44 @@ Juegos interactivos para facilitar talleres y conferencias de bienestar y salud 
 
 Desarrollados por **Jorge Luis Forero Herrera** · Profesional en Psicología · Magíster en Prevención de Riesgos Laborales.
 
+[![Vista previa](img/vista-previa.jpg)](https://jorgeforero-dev.github.io/juegos-felicidad-laboral/)
+
+**Entrar:** https://jorgeforero-dev.github.io/juegos-felicidad-laboral/
+
 ## Equilibrio trabajo-familia
 
-| Juego | De qué trata | Jugar |
-|---|---|---|
-| **El estrés viaja** | Una carrera animada de la planta a la casa. El grupo le dice a quien juega cuándo saltar y cuándo deslizarse. En el camino hay paradas con preguntas para conversar sobre cómo dejar el estrés del trabajo antes de llegar a casa. Pensado para proyectar en pantalla compartida. | [Abrir](https://jorgeforero-dev.github.io/juegos-felicidad-laboral/El_estres_viaja.html) |
-| **Postal para casa** | Cada participante arma una postal animada para alguien de su familia: elige el destinatario, escribe su mensaje y el momento del día, y la descarga o la comparte por WhatsApp. | [Abrir](https://jorgeforero-dev.github.io/juegos-felicidad-laboral/Postal_para_casa.html) |
+### El estrés viaja
+
+[![El estrés viaja](img/estres-viaja.gif)](https://jorgeforero-dev.github.io/juegos-felicidad-laboral/El_estres_viaja.html)
+
+Una carrera animada de la planta a la casa. El grupo guía a quien juega y, en el camino, las paradas dejan preguntas para conversar sobre cómo no llevarse el trabajo en la mochila. [**Abrir el juego →**](https://jorgeforero-dev.github.io/juegos-felicidad-laboral/El_estres_viaja.html)
+
+### Postal para casa
+
+[![Postal para casa](img/postal-para-casa.jpg)](https://jorgeforero-dev.github.io/juegos-felicidad-laboral/Postal_para_casa.html)
+
+Cada participante arma una postal animada para su familia: elige a quién, escribe su mensaje y la descarga o la comparte por WhatsApp. [**Abrir el juego →**](https://jorgeforero-dev.github.io/juegos-felicidad-laboral/Postal_para_casa.html)
+
 
 ## Felicidad laboral · Sentido y engagement
 
-| Juego | De qué trata | Jugar |
-|---|---|---|
-| **Gran Premio Engagement** | Carrera de karts en pseudo-3D. Cada vuelta plantea preguntas sobre las tres dimensiones del engagement: vigor, dedicación y absorción. Pensado para proyectar. | [Abrir](https://jorgeforero-dev.github.io/juegos-felicidad-laboral/Juego1_Gran_Premio.html) |
-| **Operación Energía** | Tres misiones, de la válvula al país: cerrar una fuga, conversar en equipo y entregar la carga. Muestra cómo cada tarea aporta a un propósito mayor. Pensado para proyectar. | [Abrir](https://jorgeforero-dev.github.io/juegos-felicidad-laboral/Juego2_Operacion_Energia.html) |
-| **El gran rescate** | Aventura en pixel art con preguntas de sentido y engagement. Cada respuesta acertada acerca al héroe al rescate. Pensado para proyectar. | [Abrir](https://jorgeforero-dev.github.io/juegos-felicidad-laboral/Juego3_El_Gran_Rescate.html) |
+### Gran Premio Engagement
+
+[![Gran Premio Engagement](img/gran-premio.jpg)](https://jorgeforero-dev.github.io/juegos-felicidad-laboral/Juego1_Gran_Premio.html)
+
+Carrera de karts en pseudo-3D. Cada vuelta plantea preguntas sobre las tres dimensiones del engagement: vigor, dedicación y absorción. [**Abrir el juego →**](https://jorgeforero-dev.github.io/juegos-felicidad-laboral/Juego1_Gran_Premio.html)
+
+### Operación Energía
+
+[![Operación Energía](img/operacion-energia.jpg)](https://jorgeforero-dev.github.io/juegos-felicidad-laboral/Juego2_Operacion_Energia.html)
+
+Tres misiones, de la válvula al país: cerrar una fuga, conversar en equipo y entregar la carga. Muestra cómo cada tarea aporta a un propósito mayor. [**Abrir el juego →**](https://jorgeforero-dev.github.io/juegos-felicidad-laboral/Juego2_Operacion_Energia.html)
+
+### El gran rescate
+
+[![El gran rescate](img/gran-rescate.jpg)](https://jorgeforero-dev.github.io/juegos-felicidad-laboral/Juego3_El_Gran_Rescate.html)
+
+Aventura en pixel art con preguntas de sentido y engagement. Cada respuesta acertada acerca al héroe al rescate. [**Abrir el juego →**](https://jorgeforero-dev.github.io/juegos-felicidad-laboral/Juego3_El_Gran_Rescate.html)
 
 ## Cómo usarlos
 
